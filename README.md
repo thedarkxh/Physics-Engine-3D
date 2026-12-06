@@ -25,7 +25,7 @@ One of the key features of this engine is the distinction between:
 
 ## 🚀 How to Run
 1. **Cloud:** Click the "Open in Colab" badge above.
-2. **Local:** Clone the repo and run `pip install -r requirements.txt` then `python main.py`.
+2. **Local:** Clone the repo and run `pip install numpy matplotlib` then `python main.py` (or install `ipywidgets` as well for `projectile_sim.ipynb`).
 3. **Standalone:** Download the latest `.exe` from the [Releases](https://github.com/thedarkxh/Physics-Engine-3D/releases) tab.
 
 ## 🇯🇵 Aiming for Japan (MEXT)
